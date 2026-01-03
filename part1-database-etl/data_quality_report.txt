@@ -1,0 +1,29 @@
+FlexiMart Data Quality Report
+=============================
+
+Customers Data
+--------------
+Total records processed: 25
+Duplicate records removed: 1
+Missing emails handled: 5
+Records loaded successfully: 24
+
+Products Data
+-------------
+Total records processed: 20
+Duplicate records removed: 0
+Missing prices handled: 3
+Missing stock values handled: 1
+Records loaded successfully: 20
+
+Sales Data
+----------
+Total records processed: 40
+Duplicate records removed: 1
+Records dropped due to missing customer/product IDs: 5
+Records loaded successfully: 35
+
+Overall Status
+--------------
+ETL pipeline executed successfully.
+All cleaned data loaded into MySQL database.
